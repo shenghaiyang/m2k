@@ -1,0 +1,12 @@
+[package]
+name = "m2k"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.100.1"
+authors = ["shenghaiyang"]
+repository = "https://github.com/shenghaiyang/m2k"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+description = "Generate Buck2 build files from Maven dependencies."
+
+[dependencies]
